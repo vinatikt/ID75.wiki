@@ -13,3 +13,10 @@ Year | Date | Month
 
 ### Insert Image (first save, then code, then commit to changes i.e. save image, then add image url from above tab)
 
+![](https://github.com/vinatikt/ID75/blob/main/444ea7ee7892661bbaef8e0b8eeec4b7.jpg)
+
+# Creating a new link
+
+To join the celebrations visit 
+
+Creating a link to an email address:
