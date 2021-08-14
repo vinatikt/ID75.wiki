@@ -19,6 +19,6 @@ Year | Date | Month
 
 To join the celebrations visit 
 
-Creating a link to an email address:[]
+Creating a link to an email address:
 
 [link text](mailto:vinati.tahilianey@gmail.com)
