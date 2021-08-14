@@ -1,1 +1,15 @@
 # Welcome to the ID75 wiki!
+
+* Wishing you all
+* a very Happy
+* 75th Independence Day!
+
+## Create a Table (Always ---| s in next line)
+
+Year | Date | Month 
+---|---|---
+1947 | 15 | August
+2021 | 15 | August
+
+### Insert Image (first save, then code, then commit to changes i.e. save image, then add image url from above tab)
+
